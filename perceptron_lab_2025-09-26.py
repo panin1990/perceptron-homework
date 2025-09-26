@@ -23,7 +23,7 @@ HEADLESS = os.environ.get("MPLBACKEND", "").lower() == "agg"
 PLOTS_DIR = "plots"
 os.makedirs(PLOTS_DIR, exist_ok=True)
 
-# Параметры (можешь менять)
+# Параметры
 EPOCHS_SIGN = 30
 EPOCHS_SMOOTH = 3000
 EPOCHS_REGR = 3000
@@ -73,7 +73,6 @@ def d_tanh(x: float) -> float:
 def dot(w: List[float], x: List[float]) -> float:
     return sum(wi*xi for wi, xi in zip(w, x))
 
-# ---- небольшие утилиты логирования ----
 def log_goal(goal_id: int, title: str, extra: str = ""):
     print("\n" + "="*60)
     print(f"ДЕЛАЕМ ЦЕЛЬ #{goal_id}: {title}")
