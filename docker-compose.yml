@@ -1,0 +1,10 @@
+services:
+  lab1:
+    build: .
+    image: perceptron-lab1:latest
+    environment:
+      - MPLBACKEND=Agg
+    volumes:
+      - ./:/app
+    working_dir: /app
+    command: ["python", "/app/perceptron_lab_2025-09-26.py"]
